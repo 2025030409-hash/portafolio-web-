@@ -7,7 +7,7 @@
   <meta name="description" content="Portafolio de desarrollo web y estudiante de TI.">
   <link rel="stylesheet" href="estilo/estilo.css">
   <script>
-    /* Aplica el tema guardado antes de pintar para evitar parpadeo */
+    
     try { document.documentElement.dataset.theme = localStorage.getItem('theme') ||
       (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch (e) {}
   </script>
@@ -15,13 +15,13 @@
 <body>
   <a class="skip" href="#inicio" data-i18n="skip">Saltar al contenido</a>
 
-  <!-- Barra superior (solo móvil) -->
+  
   <header class="topbar">
     <span class="brand">Jose Miguel Marchena Sanchez</span>
     <button class="icon-btn" id="menuBtn" aria-expanded="false" aria-controls="sidebar" data-i18n-aria="menu" aria-label="Abrir menú">☰</button>
   </header>
 
-  <!-- Barra lateral (fija en escritorio, colapsable en móvil) -->
+  
   <aside class="sidebar" id="sidebar">
     <picture class="avatar">
       <img src="img/yo.jpg" width="120" height="120" alt="Fotografía de perfil" data-i18n-alt="avatar_alt">
@@ -57,9 +57,9 @@
       <p class="role" data-i18n="role">Desarrollador web y estudiante de Tecnologías de la Información</p>
       <p class="lead" data-i18n="hero_p">Construyo interfaces claras, accesibles y adaptables a cualquier pantalla.</p>
       <div class="actions">
-        <!-- Coloca tu CV en docs/cv.pdf -->
-        <a class="btn" href="docs/CV.pdf" target="_blank" rel="noopener" data-i18n="cv_view">Ver currículum (PDF)</a>
-        <a class="btn ghost" href="docs/CV.pdf" download data-i18n="cv_download">Descargar</a>
+        
+        <a class="btn" href="docs/cv.pdf" target="_blank" rel="noopener" data-i18n="cv_view">Ver currículum (PDF)</a>
+        <a class="btn ghost" href="docs/cv.pdf" download data-i18n="cv_download">Descargar</a>
       </div>
     </section>
 
@@ -101,7 +101,7 @@
           <p data-i18n="p1_desc">Aplicación Android con navegación por pestañas, escáner QR y almacenamiento local de datos.</p>
           <p class="stack">Kotlin · Android Studio · SQLite</p>
           <div class="actions">
-            <!-- Reemplaza por tu repositorio real -->
+            
             <a class="btn small" href="https://gitlab.com/2025030409/unidad02_43_jose.git" target="_blank" rel="noopener" data-i18n="repo">Repositorio</a>
           </div>
         </article>
@@ -110,7 +110,7 @@
           <p data-i18n="p2_desc">Este sitio: diseño adaptable, tres idiomas y modo claro u oscuro, sin librerías externas.</p>
           <p class="stack">HTML5 · CSS3 · JavaScript</p>
           <div class="actions">
-            <!-- Reemplaza por tu URL de GitHub Pages y tu repositorio -->
+            
             <a class="btn small" href="https://github.com/2025030409-hash/portafolio-web-.git" target="_blank" rel="noopener" data-i18n="demo">Demo</a>
             <a class="btn small ghost" href="https://github.com/2025030409-hash" target="_blank" rel="noopener" data-i18n="repo">Repositorio</a>
           </div>
@@ -121,7 +121,7 @@
     <section id="certificados">
       <h2 data-i18n="certs_title">Certificados y reconocimientos</h2>
       <div class="grid">
-        <!-- Coloca las imágenes en img/ y los enlaces de verificación reales -->
+        
         <figure class="card cert">
           <a href="img/css.JPG" target="_blank" rel="noopener">
             <img src="img/css.JPG" loading="lazy" width="480" height="340" alt="Certificado 1" data-i18n-alt="cert1_alt">

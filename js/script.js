@@ -1,6 +1,6 @@
 'use strict';
 
-/* ===== Textos por idioma (claves = valores de data-i18n en index.html) ===== */
+
 const I18N = {
   es: {
     skip: 'Saltar al contenido', menu: 'Abrir o cerrar el menú', theme: 'Cambiar entre tema claro y oscuro',
@@ -101,7 +101,7 @@ const store = {
   set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* sin almacenamiento */ } }
 };
 
-/* ===== Idioma ===== */
+
 function setLang(lang) {
   const dict = I18N[lang] || I18N.es;
   root.lang = lang;
@@ -117,7 +117,7 @@ $('#lang').addEventListener('change', (e) => setLang(e.target.value));
 const browserLang = (navigator.language || 'es').slice(0, 2);
 setLang(store.get('lang') || (I18N[browserLang] ? browserLang : 'es'));
 
-/* ===== Tema claro / oscuro ===== */
+
 const themeBtn = $('#themeBtn');
 const syncTheme = () => themeBtn.setAttribute('aria-pressed', root.dataset.theme === 'dark');
 themeBtn.addEventListener('click', () => {
@@ -127,7 +127,7 @@ themeBtn.addEventListener('click', () => {
 });
 syncTheme();
 
-/* ===== Menú móvil ===== */
+
 const sidebar = $('#sidebar');
 const menuBtn = $('#menuBtn');
 function toggleMenu(open) {
@@ -138,7 +138,7 @@ menuBtn.addEventListener('click', () => toggleMenu(!sidebar.classList.contains('
 sidebar.querySelectorAll('.menu a').forEach((a) => a.addEventListener('click', () => toggleMenu(false)));
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') toggleMenu(false); });
 
-/* ===== Resaltar la sección visible en el menú ===== */
+
 const links = [...document.querySelectorAll('.menu a')];
 const observer = new IntersectionObserver((entries) => {
   entries.forEach((en) => {

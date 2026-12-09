@@ -1,4 +1,4 @@
-/* ===== Tokens ===== */
+
 :root {
   --bg: #f6f7f9; --surface: #ffffff; --text: #17212b; --muted: #55626f;
   --accent: #0b6580; --accent-ink: #ffffff; --line: #d9dee4;
@@ -15,7 +15,7 @@
   color-scheme: dark;
 }
 
-/* ===== Base ===== */
+
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
 body { margin: 0; font: 1rem/1.65 var(--font-body); background: var(--bg); color: var(--text); }
@@ -33,7 +33,7 @@ img { max-width: 100%; height: auto; display: block; }
 .plain { list-style: none; padding: 0; margin: 0 0 1rem; }
 .plain li { margin-bottom: .4rem; }
 
-/* ===== Barra lateral y barra superior ===== */
+
 .topbar { position: fixed; inset: 0 0 auto 0; height: 3.5rem; display: flex; align-items: center;
   justify-content: space-between; padding: 0 1rem; background: var(--side-bg); color: var(--side-text); z-index: 30; }
 .brand { font-family: var(--font-head); font-weight: 700; }
@@ -52,7 +52,7 @@ select, .icon-btn { font: inherit; color: var(--side-text); background: transpar
 select option { color: #17212b; }
 .icon-btn { font-size: 1.1rem; min-width: 2.75rem; min-height: 2.75rem; }
 
-/* ===== Contenido ===== */
+
 main { padding: 4.5rem 1.25rem 2rem; max-width: 62rem; margin: 0 auto; }
 main section { padding: 2.5rem 0; border-bottom: 1px solid var(--line); }
 .hero { min-height: 70vh; display: flex; flex-direction: column; justify-content: center; }
@@ -76,7 +76,7 @@ main section { padding: 2.5rem 0; border-bottom: 1px solid var(--line); }
 .cert figcaption { margin-top: .6rem; font-size: .95rem; }
 footer { padding-top: 1.5rem; color: var(--muted); }
 
-/* ===== Escritorio: barra lateral fija ===== */
+
 @media (min-width: 992px) {
   .topbar, #menuBtn { display: none; }
   .sidebar { top: 0; transform: none; width: var(--sidebar-w); padding-top: 2.5rem; }
@@ -84,7 +84,7 @@ footer { padding-top: 1.5rem; color: var(--muted); }
   main > * { max-width: 60rem; }
   html { scroll-padding-top: 1rem; }
 }
-/* ===== Tablet ===== */
+
 @media (min-width: 600px) and (max-width: 991px) {
   main { padding-inline: 2rem; }
 }
